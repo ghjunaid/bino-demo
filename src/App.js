@@ -2,8 +2,8 @@ import React from "react";
 
 function App() {
   const waNumber = "919800081110"; // Bino WhatsApp number
-  const defaultText = "Hi Bino! I'm looking for...";
-  const waLink = `https://wa.me/${waNumber}?text=${encodeURIComponent(defaultText)}`;
+  
+  const waLink = `https://api.whatsapp.com/send/?phone=919800081110&text=Hi+Bino%21+I%27m+looking+for...&type=phone_number&app_absent=0`;
 
   const handleShare = async () => {
     const shareData = {
